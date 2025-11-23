@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> CSS Manipulation</title>
+</head>
+<style>
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ffffff;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.dark-theme {
+    background-color: #333333;
+    color: #ffffff;
+}
+.dark-theme button {
+    background-color: #555555;
+    color: #ffffff;
+}
+
+
+</style>
+<body>
+    <div class="container">
+        <button>
+            Dark Theme
+        </button>
+    </div>
+    
+
+    <script>
+
+        const makeDark = () => {
+            const container = document.querySelector('.container');
+            container.classList.add('dark-theme');
+        };
+
+        const button = document.querySelector('button');
+
+        button.addEventListener('click', makeDark);
+    ;
+    </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SheCodes-Basics add on</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+
+        .city1, .city2, .city3, .city4 {
+            width: 200px;
+            height: 150px;
+            margin: 20px;
+            transition: transform 0.5s;
+        }
+
+        img.city1 {
+            transform: rotate(15deg);
+        }
+        img.city1:hover {
+            transform: rotate(0deg) scale(1.1);
+        }
+
+        img.city2 {
+           transform: rotate(45deg);
+        }
+
+        img.city2:hover {
+            transform: rotate(0deg) scale(1.3);
+        }
+
+        img.city3{
+            transform: rotate(-30deg) scale(2);
+        }
+        img.city3:hover{
+            transform: scale(0.5);
+        }
+
+        img.city4 {
+            transform: skewX(20deg);
+        }
+
+        img.city4:hover {
+            transform: skewX(0deg) scale(1.2) rotate(360deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="transform">
+        <img src="https://thecapital.co.za/wp-content/uploads/2021/03/Cape-Town.jpg" alt="" class="city1">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg" alt="" class="city2">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCztvdq1Fyyq5bu7ql2wSMnb9adM3QP9Q7yg&s" alt="" class="city3">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/78/df/5c/sandals-montego-bay-resort.jpg?w=900&h=500&s=1" alt="" class="city4">
+       </div>
+    
+</body>
+</html>
